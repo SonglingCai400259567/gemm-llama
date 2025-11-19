@@ -1,0 +1,105 @@
+{
+  "context": {
+    "date": "2025-11-12T16:56:15-05:00",
+    "host_name": "LAPTOP-IC541JQD",
+    "executable": "C:\\Users\\10107\\Desktop\\unionLLM\\high-performance-compiler-design-modify\\build\\Release\\gemm_bench_json.exe",
+    "num_cpus": 32,
+    "mhz_per_cpu": 2495,
+    "caches": [
+      {
+        "type": "Data",
+        "level": 1,
+        "size": 32768,
+        "num_sharing": 2
+      },
+      {
+        "type": "Instruction",
+        "level": 1,
+        "size": 32768,
+        "num_sharing": 2
+      },
+      {
+        "type": "Unified",
+        "level": 2,
+        "size": 1048576,
+        "num_sharing": 2
+      },
+      {
+        "type": "Unified",
+        "level": 3,
+        "size": 33554432,
+        "num_sharing": 16
+      }
+    ],
+    "load_avg": [],
+    "library_version": "v1.9.4",
+    "library_build_type": "release",
+    "json_schema_version": 1
+  },
+  "benchmarks": [
+    {
+      "name": "GEMM/512x512x512",
+      "family_index": 0,
+      "per_family_instance_index": 0,
+      "run_name": "GEMM/512x512x512",
+      "run_type": "iteration",
+      "repetitions": 1,
+      "repetition_index": 0,
+      "threads": 1,
+      "iterations": 13,
+      "real_time": 4.2656138463196561e+07,
+      "cpu_time": 3.8461538461538464e+07,
+      "time_unit": "ns",
+      "GFLOPs": 5.3687091200000000e+08,
+      "RelErr": 4.4223836397142541e-07
+    },
+    {
+      "name": "GEMM/1024x1024x1024",
+      "family_index": 1,
+      "per_family_instance_index": 0,
+      "run_name": "GEMM/1024x1024x1024",
+      "run_type": "iteration",
+      "repetitions": 1,
+      "repetition_index": 0,
+      "threads": 1,
+      "iterations": 2,
+      "real_time": 3.0249560001539063e+08,
+      "cpu_time": 2.8125000000000000e+08,
+      "time_unit": "ns",
+      "GFLOPs": 3.8177487075555553e+09,
+      "RelErr": 6.0110498433571444e-07
+    },
+    {
+      "name": "GEMM/2048x1024x512",
+      "family_index": 2,
+      "per_family_instance_index": 0,
+      "run_name": "GEMM/2048x1024x512",
+      "run_type": "iteration",
+      "repetitions": 1,
+      "repetition_index": 0,
+      "threads": 1,
+      "iterations": 2,
+      "real_time": 3.3493645000271499e+08,
+      "cpu_time": 2.7343750000000000e+08,
+      "time_unit": "ns",
+      "GFLOPs": 3.9268272420571427e+09,
+      "RelErr": 4.4081570983084789e-07
+    },
+    {
+      "name": "GEMM/2048x2048x2048",
+      "family_index": 3,
+      "per_family_instance_index": 0,
+      "run_name": "GEMM/2048x2048x2048",
+      "run_type": "iteration",
+      "repetitions": 1,
+      "repetition_index": 0,
+      "threads": 1,
+      "iterations": 1,
+      "real_time": 2.3762130999821239e+09,
+      "cpu_time": 2.1250000000000000e+09,
+      "time_unit": "ns",
+      "GFLOPs": 8.0846443218823528e+09,
+      "RelErr": 8.3201466929347404e-07
+    }
+  ]
+}

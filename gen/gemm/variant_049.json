@@ -1,0 +1,16 @@
+{
+  "MB": 384,
+  "NB": 384,
+  "KB": 384,
+  "MR": 4,
+  "NR": 8,
+  "UNROLL_K": 2,
+  "VEC_WIDTH": 8,
+  "USE_AVX2": true,
+  "NUM_THREADS": 8,
+  "OMP_COLLAPSE_IJ": true,
+  "PACK_B": true,
+  "ALIGN_BYTES": 64,
+  "PREFETCH_DIST": 4,
+  "HANDLE_TAILS": true
+}

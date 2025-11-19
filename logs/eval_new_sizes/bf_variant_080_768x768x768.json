@@ -1,0 +1,57 @@
+{
+  "context": {
+    "date": "2025-11-17T16:36:50-05:00",
+    "host_name": "LAPTOP-IC541JQD",
+    "executable": "C:\\Users\\10107\\Desktop\\unionLLM\\high-performance-compiler-design-modify\\build\\Release\\gemm_bench_json.exe",
+    "num_cpus": 32,
+    "mhz_per_cpu": 2495,
+    "caches": [
+      {
+        "type": "Data",
+        "level": 1,
+        "size": 32768,
+        "num_sharing": 2
+      },
+      {
+        "type": "Instruction",
+        "level": 1,
+        "size": 32768,
+        "num_sharing": 2
+      },
+      {
+        "type": "Unified",
+        "level": 2,
+        "size": 1048576,
+        "num_sharing": 2
+      },
+      {
+        "type": "Unified",
+        "level": 3,
+        "size": 33554432,
+        "num_sharing": 16
+      }
+    ],
+    "load_avg": [],
+    "library_version": "v1.9.4",
+    "library_build_type": "release",
+    "json_schema_version": 1
+  },
+  "benchmarks": [
+    {
+      "name": "GEMM/768x768x768",
+      "family_index": 0,
+      "per_family_instance_index": 0,
+      "run_name": "GEMM/768x768x768",
+      "run_type": "iteration",
+      "repetitions": 1,
+      "repetition_index": 0,
+      "threads": 1,
+      "iterations": 2,
+      "real_time": 2.8256489999876064e+08,
+      "cpu_time": 2.8125000000000000e+08,
+      "time_unit": "ns",
+      "GFLOPs": 1.6106127360000000e+09,
+      "RelErr": 5.2090276175210154e-07
+    }
+  ]
+}

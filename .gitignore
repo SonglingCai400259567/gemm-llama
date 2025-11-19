@@ -1,0 +1,69 @@
+# Prerequisites
+*.d
+
+# Compiled Object files
+*.slo
+*.lo
+*.o
+*.obj
+
+# Precompiled Headers
+*.gch
+*.pch
+
+# Linker files
+*.ilk
+
+# Debugger Files
+*.pdb
+
+# Compiled Dynamic libraries
+*.so
+*.dylib
+*.dll
+
+# Fortran module files
+*.mod
+*.smod
+
+# Compiled Static libraries
+*.lai
+*.la
+*.a
+*.lib
+
+# Executables
+*.exe
+*.out
+*.app
+
+# debug information files
+*.dwo
+
+# Temporary files
+build/
+tmp/
+cmake-build-*/
+# IDE files
+.vscode/
+.idea/
+*.code-workspace
+*.sublime-project
+*.sublime-workspace
+*.xcodeproj
+*.xcworkspace
+*.project
+*.cproject
+*.settings/
+*.classpath
+*.launch
+*.metadata/
+*.loadpath
+*.pydevproject
+*.ncb
+*.sdf
+*.opensdf
+venv/
+.env/
+.env.bak
+.env.local
