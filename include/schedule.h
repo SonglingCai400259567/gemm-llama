@@ -3,7 +3,6 @@
 
 namespace swiftware::hpp {
 
-// 固定首批可调字段（先给出安全默认值）
 struct ScheduleParams {
   // 外层块（cache 友好）
   int MB = 128;   // block size along M
@@ -17,7 +16,7 @@ struct ScheduleParams {
   // 循环/向量化
   int  UNROLL_K   = 4;
   int  VEC_WIDTH  = 8;    // AVX2: 8 x float
-  bool USE_AVX2   = true; // 允许日后切到标量
+  bool USE_AVX2   = true; 
 
   // 并行
   int  NUM_THREADS   = 0;     // 0=使用 omp_get_max_threads()

@@ -1,0 +1,1 @@
+Because of the file size limit from Github, you can download all the model weights from https://drive.google.com/file/d/1mOU2K-NKtF08BxY0cIBmLUjXtDzy43YI/view?usp=sharing

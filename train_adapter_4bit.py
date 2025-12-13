@@ -216,18 +216,19 @@ def main():
     training_args = TrainingArguments(
         output_dir=OUT_DIR,
         per_device_train_batch_size=1,       # 8B + bf16，先保守一点
-        gradient_accumulation_steps=8,       # 1 * 8 = 8 有效 batch
-        num_train_epochs=2,
-        learning_rate=1e-5,                  # Pfeiffer 常用比 LoRA 稍大一点
+        gradient_accumulation_steps=16,       # 1 * 8 = 8 有效 batch
+        num_train_epochs=3,
+        learning_rate=1.5e-5,                  # Pfeiffer 常用比 LoRA 稍大一点
         lr_scheduler_type="cosine",
         warmup_ratio=0.1,
         logging_steps=10,
         save_strategy="epoch",
-        bf16=torch.cuda.is_available(),      # 有 bf16 就开
+        bf16=False,      # 有 bf16 就开
+        fp16=True,  
         gradient_checkpointing=True,
-        optim="adamw_torch",
+        optim="paged_adamw_32bit",
         weight_decay=0.01,
-        max_grad_norm=1.0,
+        max_grad_norm=0.5,
         report_to=[],                        # 不上报到 wandb
     )
 

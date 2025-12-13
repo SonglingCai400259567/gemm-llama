@@ -164,7 +164,7 @@ def add_pfeiffer_adapter(model):
 
     # Pfeiffer = SeqBnConfig：只在 FFN 之后插 bottleneck adapter :contentReference[oaicite:0]{index=0}
     adapter_config = SeqBnConfig(
-        reduction_factor=16,      # 常见配置：16 / 32，你可以之后试一下 32
+        reduction_factor=32,      # 常见配置：16 / 32，你可以之后试一下 32
         non_linearity="relu",     # 或 "gelu"
         dropout=0.0,              # 数据不大，可以先设 0
         # 可以打开 gating 等高级选项：use_gating=True 等
@@ -211,9 +211,9 @@ def main():
         per_device_train_batch_size=1,       # 8B + bf16，先保守一点
         gradient_accumulation_steps=8,       # 1 * 8 = 8 有效 batch
         num_train_epochs=3,
-        learning_rate=1e-4,                  # Pfeiffer 常用比 LoRA 稍大一点
+        learning_rate=1e-5,                  # Pfeiffer 常用比 LoRA 稍大一点
         lr_scheduler_type="cosine",
-        warmup_ratio=0.03,
+        warmup_ratio=0.1,
         logging_steps=10,
         save_strategy="epoch",
         bf16=torch.cuda.is_available(),      # 有 bf16 就开
